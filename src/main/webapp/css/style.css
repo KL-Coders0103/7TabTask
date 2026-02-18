@@ -1,0 +1,125 @@
+/* ===== GLOBAL ===== */
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #eef2f7, #e5e9f2);
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #1f2937;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    background: #ffffff;
+    padding: 22px 28px;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ===== TAB BAR ===== */
+
+.x-tab-bar {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+.x-tab {
+    background: transparent !important;
+    color: #6b7280 !important;
+    border: none !important;
+    padding: 12px 18px !important;
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.x-tab:hover {
+    background: #f3f4f6 !important;
+    color: #111827 !important;
+}
+
+.x-tab-active {
+    background: #eef2ff !important;
+    color: #2563eb !important;
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 #2563eb;
+}
+
+/* ===== PANEL CARD STYLE ===== */
+
+.x-panel-body-default {
+    background: #ffffff !important;
+    border-radius: 14px;
+    padding: 24px !important;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* ===== GRID ===== */
+
+.x-grid-item-over {
+    background: #f8fafc !important;
+}
+
+.x-column-header {
+    background: #f9fafb !important;
+    font-weight: 600;
+    border-color: #e5e7eb !important;
+}
+
+/* ===== BUTTONS ===== */
+
+.x-btn-default-small {
+    background: linear-gradient(135deg, #2563eb, #3b82f6) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    color: white !important;
+    font-weight: 500;
+    padding: 8px 18px !important;
+}
+
+.x-btn-default-small:hover {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(37,99,235,0.25);
+}
+
+/* ===== FORM FIELDS ===== */
+
+.x-form-text,
+.x-form-field {
+    border-radius: 8px !important;
+    border: 1px solid #d1d5db !important;
+}
+
+.x-form-text:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+/* ===== WINDOW / POPUP ===== */
+
+.x-window-default {
+    border-radius: 14px !important;
+    overflow: hidden;
+}
+
+.x-window-header-default {
+    background: #f9fafb !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    font-weight: 600;
+}
+
+/* ===== TEXTAREA (JSON) ===== */
+
+textarea {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 12px;
+    font-family: monospace;
+    background: #f9fafb;
+}
